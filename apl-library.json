@@ -1,0 +1,20 @@
+{
+  "name": "rwslib",
+  "package": "rwslib",
+  "version": "1.0.0",
+  "title": "مكتبة rwslib — مكتبة rwslib للغة APL للغة APL",
+  "description": "مكتبة rwslib للغة APL. كلمات عربية للغة APL تلف حزمة rwslib.",
+  "entry": "rwslib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rwslib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rwslib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rwslib"
+}
