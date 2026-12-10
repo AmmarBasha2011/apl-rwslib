@@ -3,7 +3,7 @@
  "package": "rwslib",
  "version": "1.0.0",
  "title": "مكتبة rwslib للغة APL",
- "description": "مكتبة rwslib للغة APL. كلمات عربية للغة APL تلف حزمة rwslib.",
+ "description": "التعامل مع خدمات Rave السريرية بأسماء عربية: البناء والطلبات.",
  "entry": "rwslib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
